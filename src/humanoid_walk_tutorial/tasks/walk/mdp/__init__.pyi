@@ -3,9 +3,27 @@
 #
 # SPDX-License-Identifier: BSD-3-Clause
 
-from isaaclab.envs.mdp import *  # noqa: F401, F403
+__all__ = [
+    "base_angle_to_target",
+    "base_heading_proj",
+    "base_up_proj",
+    "base_yaw_roll",
+    "joint_pos_limits_penalty_ratio",
+    "move_to_target_bonus",
+    "power_consumption",
+    "progress_reward",
+    "upright_posture_bonus",
+]
 
-from .events import reset as reset
-from .observations import observation as observation
-from .rewards import reward as reward
-from .terminations import termination as termination
+from .observations import base_angle_to_target, base_heading_proj, base_up_proj, base_yaw_roll
+from .rewards import (
+    joint_pos_limits_penalty_ratio,
+    move_to_target_bonus,
+    power_consumption,
+    progress_reward,
+    upright_posture_bonus,
+)
+
+# shared terms that used to live in this package, re-exported for backwards compatibility
+from isaaclab.envs.mdp import survival_success_rate, terminated_penalty
+from isaaclab.envs.mdp import *

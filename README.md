@@ -1,3 +1,6 @@
+![App demo](logs/rsl_rl/humanoid/2026-12-27_16-13-45_test6/videos/play/clip_model_499_0001.gif)
+
+
 # humanoid_walk_tutorial
 
 An installable downstream Isaac Lab task package with a standard uv `src` layout.
